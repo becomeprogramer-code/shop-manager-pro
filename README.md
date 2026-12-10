@@ -39,5 +39,9 @@ To get Pro: send Rs 500 by JazzCash or Easypaisa to **0313-1502231**, then enter
 ## Version
 **v1.8**: animated logo, new design, quick actions on the Dashboard, search, Back-button support, cloud sync, password reset in the app, Pro at Rs 500 / month.
 
+## Privacy
+- [Privacy Policy](docs/privacy-policy.md)
+- [Delete your account](docs/delete-account.md)
+
 ## Contact
 WhatsApp: 0313-1502231
